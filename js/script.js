@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:8000';
+const API_URL = 'https://chatbot-copa-do-mundo-ug1c.onrender.com';
 const $ = id => document.getElementById(id);
 const questions = ['🏆 Qual seleção possui mais títulos mundiais?', '🇧🇷 Quais Copas do Mundo o Brasil venceu?', '⚽ Quem é o maior artilheiro da história das Copas?', '🌎 Onde aconteceu a primeira Copa do Mundo?', '📊 Quais são os maiores recordes da competição?', '📅 Como funciona o formato da Copa do Mundo de 2026?'];
 let history = [], busy = false;
